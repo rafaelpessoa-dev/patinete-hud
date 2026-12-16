@@ -1,0 +1,19 @@
+# Assinatura do APK — NUNCA publicar
+*.keystore
+keystore-senha.txt
+*senha*
+*password*
+*secret*
+
+# Builds e binários gerados
+*.apk
+*.idsig
+android/build/
+build/
+dist/
+
+# Arquivos locais / pessoais
+.env
+*.local
+.DS_Store
+*.zip
